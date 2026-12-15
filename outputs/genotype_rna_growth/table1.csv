@@ -1,0 +1,7 @@
+Stress,CNV representation,Range,Without RNA (%),With RNA (%),Gain (pp)
+Copper,Binary class,—,55.51,56.45,0.94
+Copper,Log₂ copies,0.50–45.50,68.29,68.37,0.08
+Arsenite,Binary class,—,23.15,23.89,0.74
+Arsenite,Log₂ copies,0.50–4.50,23.81,24.11,0.3
+Salt,Binary class,—,12.84,15.45,2.61
+Salt,Log₂ copies,0.33–18.00,8.23,12.18,3.95

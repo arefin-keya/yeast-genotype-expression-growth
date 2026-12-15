@@ -1,0 +1,12 @@
+bed-reader==1.1.0
+fastlmm==0.6.13
+fastlmmclib==0.0.8
+ipykernel==7.4.0
+ipython==9.18.1
+matplotlib==3.11.2
+numpy==2.4.6
+pandas==3.1.1
+pysnptools==0.5.15
+scikit-learn==1.9.1
+scipy==1.17.1
+statsmodels==0.15.0

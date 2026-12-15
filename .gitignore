@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.DS_Store
+
+# macOS files
+.DS_Store
+.AppleDouble
+._*
